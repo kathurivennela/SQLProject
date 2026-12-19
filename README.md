@@ -125,4 +125,4 @@ Successfully developed a relational database for a mini e-commerce platform and 
 
 **Kathuri Vennela**
 
-GitHub:(https://github.com/kathurivennela)
+GitHub:kathurivennela(https://github.com/kathurivennela)
