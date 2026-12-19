@@ -219,12 +219,10 @@ update customers set email="vennela16@gmail.com" where customer_id=101;
 select * from customers;
 
 -- 3.Update product category.
-
-
 update products set category_id=1 where product_id=205;
 select * from products;
-
 set sql_safe_updates=0;
+
 -- 4.Delete cancelled orders.
 Delete From Order_Items Where order_id in(
 Select order_id from(Select order_id from Orders Where status='Cancelled') AS t
